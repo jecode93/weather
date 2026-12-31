@@ -62,7 +62,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "jwt", "~> 3.5"
+gem "jwt", "~> 3.6"
 
 gem "devise", "~> 5.0"
 
